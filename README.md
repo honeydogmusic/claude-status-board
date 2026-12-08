@@ -81,3 +81,7 @@ The first time you do work here that changes the project's state, create `_admin
 ## Privacy
 
 A session backup zip contains the full conversation, including originals of files Claude viewed during it (PDFs, images, documents). Check what's inside before sharing a backup, and keep `_admin/` out of public repositories.
+
+## License
+
+MIT

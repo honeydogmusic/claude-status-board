@@ -4,5 +4,6 @@
   "description": "긴 프로젝트의 기억을 대화가 아니라 프로젝트 폴더 안의 현황판·일지·세션 파일(_admin/현황/)에 두는 방식. 세션 시작 훅과 현황판·세션 백업 스킬 2개 (한국어판)",
   "author": { "name": "honeydogmusic" },
   "repository": "https://github.com/honeydogmusic/claude-status-board",
+  "license": "MIT",
   "keywords": ["status-board", "project-memory", "session", "backup", "korean"]
 }
