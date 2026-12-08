@@ -1,0 +1,8 @@
+{
+  "name": "status-board-en",
+  "version": "0.1.0",
+  "description": "Keep a long project's memory in files inside the project folder (_admin/status/: board, journal, per-session files) instead of in the conversation. A session-start hook plus two skills: status board and session backup (English edition)",
+  "author": { "name": "honeydogmusic" },
+  "repository": "https://github.com/honeydogmusic/claude-status-board",
+  "keywords": ["status-board", "project-memory", "session", "backup", "english"]
+}

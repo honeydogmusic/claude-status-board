@@ -1,0 +1,19 @@
+{
+  "name": "status-board",
+  "owner": {
+    "name": "honeydogmusic"
+  },
+  "description": "Status board plugins for Claude Code: keep a long project's memory in files inside the project folder. Korean and English editions — install one.",
+  "plugins": [
+    {
+      "name": "status-board-ko",
+      "source": "./plugins/status-board-ko",
+      "description": "한국어판 — 현황판(_admin/현황/)·일지·세션 파일, 세션 시작 훅, 세션 백업·아카이브"
+    },
+    {
+      "name": "status-board-en",
+      "source": "./plugins/status-board-en",
+      "description": "English edition — board, journal and session files in _admin/status/, a session-start hook, session backup and archiving"
+    }
+  ]
+}
